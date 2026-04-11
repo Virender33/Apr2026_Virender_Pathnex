@@ -1,3 +1,5 @@
 # 2 hour watching videoon linux
 # 2 hour practice on linux commands
-# 2 hour creating ec2 instance and connecting to github and pishing code in it
+# 2 hour creating ec2 instance and connecting to github and pishing code in it 
+# 1 hour revision of all the things and practiced all commands from first lecture
+
