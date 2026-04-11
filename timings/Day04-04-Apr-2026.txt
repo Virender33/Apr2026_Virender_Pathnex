@@ -1,0 +1,3 @@
+# 2 hour watching videoon linux
+# 2 hour practice on linux commands
+# 2 hour creating ec2 instance and connecting to github and pishing code in it
